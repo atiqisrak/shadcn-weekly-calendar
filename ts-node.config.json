@@ -1,0 +1,9 @@
+{
+    "ts-node": {
+        "esm": false,
+        "compilerOptions": {
+            "module": "CommonJS",
+            "target": "ES2020"
+        }
+    }
+}

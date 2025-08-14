@@ -1,0 +1,23 @@
+{
+    "name": "weekly-calendar",
+    "dependencies": [
+        "@/components/ui/avatar",
+        "@/components/ui/button",
+        "@/components/ui/hover-card",
+        "@/components/ui/scroll-area",
+        "@/lib/utils"
+    ],
+    "registryDependencies": [
+        "avatar",
+        "button",
+        "hover-card",
+        "scroll-area"
+    ],
+    "files": [
+        {
+            "name": "weekly-calendar.tsx",
+            "content": ""
+        }
+    ],
+    "type": "components:ui"
+}

@@ -1,0 +1,55 @@
+{
+    "name": "shadcn-weekly-calendar",
+    "version": "1.0.1",
+    "description": "A beautiful weekly calendar component for shadcn/ui with zoom functionality and event management",
+    "main": "weekly-calendar.tsx",
+    "files": [
+        "weekly-calendar.tsx",
+        "components/",
+        "public/",
+        "scripts/"
+    ],
+    "scripts": {
+        "build:registry": "npx ts-node scripts/build.ts",
+        "build": "npm run build:registry",
+        "prepublish": "npm run build"
+    },
+    "keywords": [
+        "shadcn",
+        "shadcn-ui",
+        "calendar",
+        "weekly-calendar",
+        "react",
+        "typescript",
+        "component",
+        "ui"
+    ],
+    "author": "Atiq Israk",
+    "license": "MIT",
+    "peerDependencies": {
+        "react": "^18.0.0",
+        "react-dom": "^18.0.0",
+        "lucide-react": "^0.263.1",
+        "class-variance-authority": "^0.7.0",
+        "clsx": "^2.0.0",
+        "tailwind-merge": "^1.14.0"
+    },
+    "devDependencies": {
+        "@types/react": "^18.0.0",
+        "@types/react-dom": "^18.0.0",
+        "@types/node": "^20.0.0",
+        "typescript": "^5.0.0",
+        "ts-node": "^10.9.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/atiqisrak/shadcn-weekly-calendar.git"
+    },
+    "bugs": {
+        "url": "https://github.com/atiqisrak/shadcn-weekly-calendar/issues"
+    },
+    "homepage": "https://github.com/atiqisrak/shadcn-weekly-calendar#readme",
+    "publishConfig": {
+        "access": "public"
+    }
+}
